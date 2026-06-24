@@ -41,7 +41,7 @@ impl Request {
     }
 
     pub fn is_woodpecker(&self) -> bool {
-        self.configs.is_some()
+        true
     }
 }
 
